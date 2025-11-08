@@ -1,0 +1,18 @@
+# Android Keystore Configuration
+# Copy this file to key.properties and fill in your actual values
+# IMPORTANT: Never commit key.properties to version control!
+
+# Path to your keystore file (e.g., upload-keystore.jks)
+storeFile=../path/to/your-keystore.jks
+
+# Password for the keystore
+storePassword=your-store-password-here
+
+# Alias of the key in the keystore
+keyAlias=your-key-alias-here
+
+# Password for the key
+keyPassword=your-key-password-here
+
+# To generate a keystore, run:
+# keytool -genkey -v -keystore ~/upload-keystore.jks -keyalg RSA -keysize 2048 -validity 10000 -alias upload
